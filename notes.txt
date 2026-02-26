@@ -1,0 +1,4 @@
+== Dev Notes ==
+- Remember to set up .env files properly for the dashboard project
+- Ask Sarah about the API key rotation schedule
+- The novatech-internal-dashboard repo needs cleanup
